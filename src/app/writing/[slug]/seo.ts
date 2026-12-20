@@ -75,7 +75,7 @@ export function getArticleJsonLd(article: Article, lang: Lang) {
       url: BASE_URL,
       logo: {
         "@type": "ImageObject",
-        url: `${BASE_URL}/ha7ch-avatar.png`,
+        url: `${BASE_URL}/ha7ch-avatar.png?v=2`,
       },
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": pageUrl },

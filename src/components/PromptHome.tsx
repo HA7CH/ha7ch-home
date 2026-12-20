@@ -59,7 +59,7 @@ export default function PromptHome({ initialLanguage }: { initialLanguage: HomeL
       </DropdownMenu>
     </div>
     <section className={styles.content} aria-label="HA7CH">
-      <h1 className={styles.brand}><img src="/ha7ch-black.svg" alt="HA7CH" width="150" height="24" /></h1>
+      <h1 className={styles.brand}><img src="/ha7ch-black.svg?v=2" alt="HA7CH" width="472" height="106" /></h1>
       <p className={styles.instruction}>copy this prompt to ur agent.</p>
       <div className={styles.promptRow}>
         <p className={styles.prompt} ref={prompt}>{en ? "Help me learn about ha7ch.com" : "帮我了解 ha7ch.com"}</p>
