@@ -51,10 +51,10 @@ export async function GET(_req: Request, { params }: { params: Params }) {
         ).then((r) => r.arrayBuffer())
       : null;
 
-  const darkLogoSvg = logoSvg.replace(/#D9D9D9/gi, "#111111");
+  const darkLogoSvg = logoSvg.replace(/#000000/gi, "#111111");
   const logoUrl = `data:image/svg+xml;utf8,${encodeURIComponent(darkLogoSvg)}`;
   const logoWidth = 120;
-  const logoHeight = Math.round((logoWidth * 78) / 487);
+  const logoHeight = Math.round((logoWidth * 106) / 472);
 
   const mutedGlobeSvg = globeSvg.replace(/currentColor/g, "rgba(0,0,0,0.4)");
   const globeUrl = `data:image/svg+xml;utf8,${encodeURIComponent(mutedGlobeSvg)}`;

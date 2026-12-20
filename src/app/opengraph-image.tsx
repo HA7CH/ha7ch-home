@@ -8,11 +8,11 @@ export const contentType = "image/png";
 
 export default async function Image() {
   const svg = await readFile(join(process.cwd(), "public/ha7ch.svg"), "utf-8");
-  const darkSvg = svg.replace(/#D9D9D9/gi, "#111111");
+  const darkSvg = svg.replace(/#000000/gi, "#111111");
   const dataUrl = `data:image/svg+xml;utf8,${encodeURIComponent(darkSvg)}`;
 
   const logoWidth = 700;
-  const logoHeight = Math.round((logoWidth * 78) / 487);
+  const logoHeight = Math.round((logoWidth * 106) / 472);
 
   return new ImageResponse(
     (

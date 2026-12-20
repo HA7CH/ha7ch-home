@@ -1,7 +1,7 @@
 .shell { min-height: 100svh; display: grid; place-items: center; padding: 100px 24px 60px; background: #fdfdfc; color: #111; color-scheme: light; position: relative; z-index: 10; font-weight: 460; }
 .content { width: min(880px, 100%); min-width: 0; }
 .brand { margin: 0 0 48px; line-height: 1; }
-.brand img { display: block; width: 150px; height: auto; }
+.brand img { display: block; width: auto; height: 24px; }
 .instruction { font-size: clamp(18px, 3vw, 25px); font-weight: 460; color: #777; margin: 0 0 28px; letter-spacing: -.00563em; }
 .promptRow { display: flex; align-items: flex-start; gap: 16px; border-top: 1px solid #dededb; padding-top: 28px; }
 .prompt { flex: 1; min-width: 0; font-size: clamp(22px, 3.4vw, 36px); line-height: 1.5; letter-spacing: -.00563em; user-select: text; text-wrap: pretty; overflow-wrap: anywhere; }

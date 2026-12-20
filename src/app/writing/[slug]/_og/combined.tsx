@@ -20,7 +20,7 @@ async function loadAssets(lang: Lang) {
     fetch("https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.8/files/inter-latin-600-normal.woff").then((r) => r.arrayBuffer()),
     fetch("https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.8/files/inter-latin-300-normal.woff").then((r) => r.arrayBuffer()),
   ]);
-  const darkSvg = svg.replace(/#D9D9D9/gi, "#111111");
+  const darkSvg = svg.replace(/#000000/gi, "#111111");
   const dataUrl = `data:image/svg+xml;utf8,${encodeURIComponent(darkSvg)}`;
 
   // HarmonyOS Sans SC is bundled locally (Regular 400 body / Bold 700 title) so
@@ -72,7 +72,7 @@ export async function renderCombined(slug: string, lang: Lang) {
 
   // ── 1:1 panel (1080×1080) ──────────────────────────────────────────────
   const logoW11 = 160;
-  const logoH11 = Math.round((logoW11 * 78) / 487);
+  const logoH11 = Math.round((logoW11 * 106) / 472);
 
   const titleSize11 = await findLargestUsableFontSize({
     text: title, font: measureFont, maxWidth: 900, maxHeight: 160, maxFontSize: 96, minFontSize: 36,
@@ -101,7 +101,7 @@ export async function renderCombined(slug: string, lang: Lang) {
 
   // ── 2.35:1 panel (1200×511) ────────────────────────────────────────────
   const logoW235 = 140;
-  const logoH235 = Math.round((logoW235 * 78) / 487);
+  const logoH235 = Math.round((logoW235 * 106) / 472);
 
   const titleSize235 = await findLargestUsableFontSize({
     text: title, font: measureFont, maxWidth: 900, maxHeight: 90, maxFontSize: 72, minFontSize: 28,

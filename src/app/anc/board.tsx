@@ -143,7 +143,7 @@ export default function Board() {
  {active===i ? <motion.section key="expanded" layout="position" className={s.expandedContent} aria-label={c.title} initial={{opacity:0}} animate={{opacity:1}} transition={{layout:layoutTransition,opacity:{duration:reduceMotion?0:.14}}}>
  <button type="button" className={s.collapse} aria-label="收起卡片" onClick={()=>setActive(null)}><CornersIn size={18}/></button>
  <motion.div layoutScroll className={s.reading}>
- <img src="/ha7ch.svg" alt="HA7CH" className={c.type==='camera'?s.expandedCameraLogo:s.logo}/>
+ <img src="/ha7ch.svg?v=2" alt="HA7CH" className={c.type==='camera'?s.expandedCameraLogo:s.logo}/>
  {c.type!=='camera' && <h2>{c.title}</h2>}
  {c.type==='camera'?cameraView:<><p className={s.summary}>{c.summary}</p>{(c.type==='origin'||c.type==='harness'||c.type==='shift')&&<Artwork kind={c.type}/>}<div className={s.prose}>{c.paragraphs.map(p=><p key={p}>{p}</p>)}</div></>}
  {c.type==='definition' && <div className={s.acronym} aria-label="ANC：AI Native Company">{[['A','AI'],['N','Native'],['C','Company']].map(([letter,word])=><div key={letter}><strong>{letter}</strong><span>{word}</span></div>)}</div>}
@@ -152,7 +152,7 @@ export default function Board() {
  </motion.div></motion.section> : <>
  <button type="button" className={`${s.tileTrigger} ${c.type==='camera'?s.cameraTrigger:''}`} aria-label={`展开：${c.title}`} aria-expanded="false" onClick={()=>setActive(i)}/>
  <motion.div key="preview" layout="position" className={s.preview} initial={{opacity:0}} animate={{opacity:1}} transition={{layout:layoutTransition,opacity:{duration:reduceMotion?0:.12}}}>
- {active!==null && c.type!=='camera'?<div className={s.compact}><strong>{compactNotes[c.id].title}</strong><span>{compactNotes[c.id].detail}</span></div>:c.type==='definition'?<><img src="/ha7ch.svg" alt="HA7CH" className={s.logo}/><div className={s.anc}>ANC</div><h2>{c.title}</h2><p>{c.summary}</p></>:c.type==='camera'?cameraView:c.type==='harness'?<><h2>{c.title}</h2><p>{c.summary}</p></>:c.type==='evidence'?<><h2>{c.title}</h2><div className={s.stat}>≈ ¾<small>AI 高绩效企业受访者<br/>根本性重设计工作流</small></div><p>{c.summary}</p></>:<><h2>{c.title}</h2>{c.type==='shift'&&<div className={s.shiftVisual}><span>vibe SaaS</span><b>→</b><strong>ANC 架构</strong></div>}<p>{c.summary}</p></>}
+ {active!==null && c.type!=='camera'?<div className={s.compact}><strong>{compactNotes[c.id].title}</strong><span>{compactNotes[c.id].detail}</span></div>:c.type==='definition'?<><img src="/ha7ch.svg?v=2" alt="HA7CH" className={s.logo}/><div className={s.anc}>ANC</div><h2>{c.title}</h2><p>{c.summary}</p></>:c.type==='camera'?cameraView:c.type==='harness'?<><h2>{c.title}</h2><p>{c.summary}</p></>:c.type==='evidence'?<><h2>{c.title}</h2><div className={s.stat}>≈ ¾<small>AI 高绩效企业受访者<br/>根本性重设计工作流</small></div><p>{c.summary}</p></>:<><h2>{c.title}</h2>{c.type==='shift'&&<div className={s.shiftVisual}><span>vibe SaaS</span><b>→</b><strong>ANC 架构</strong></div>}<p>{c.summary}</p></>}
  </motion.div></>}
  </MotionCard>)}
  </div></LayoutGroup></main></div>;

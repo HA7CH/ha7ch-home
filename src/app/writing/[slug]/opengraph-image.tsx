@@ -30,11 +30,11 @@ export default async function Image({ params }: { params: Params }) {
     ).then((r) => r.arrayBuffer()),
   ]);
 
-  const darkSvg = svg.replace(/#D9D9D9/gi, "#111111");
+  const darkSvg = svg.replace(/#000000/gi, "#111111");
   const dataUrl = `data:image/svg+xml;utf8,${encodeURIComponent(darkSvg)}`;
 
   const logoWidth = 160;
-  const logoHeight = Math.round((logoWidth * 78) / 487);
+  const logoHeight = Math.round((logoWidth * 106) / 472);
 
   const paragraphs = article?.en ?? [];
   const title = article?.titleEn ?? "HA7CH Writing";
