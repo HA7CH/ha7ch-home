@@ -1,5 +1,6 @@
 {
-  "syncedAt": "2026-09-04T20:18:07.485Z",
+  "syncedAt": "2026-12-26T08:30:43.918Z",
+  "eventsSyncedAt": "2026-12-26T08:30:43.918Z",
   "events": [
     {
       "id": "shanghai-fde-2026",
@@ -88,7 +89,7 @@
       "description": "面向 startup Founder 与正在服务企业的 FDE。先识别路径：Founder 简介公司并上传原始 BP，由 bot 阅读材料后少量追问；FDE 介绍企业改造、验证结果与投资价值，并可提交企业材料。",
       "time": "S26 首期滚动招募",
       "date": null,
-      "status": "open",
+      "status": "closed",
       "href": "https://mee7.ha7ch.com/e/anc-fund-s26"
     },
     {
@@ -106,8 +107,26 @@
       "description": "HA7CH × PROPELLER 联合呈现的上海 FDE Night，面向正在做企业 AI、FDE 与现场交付的人。参与者免费并包含餐饮，由 Alibaba 千问办公赞助支持。",
       "time": "2026 年 9 月 10 日（周四）18:00–21:00",
       "date": null,
-      "status": "open",
+      "status": "closed",
       "href": "https://mee7.ha7ch.com/e/shanghai-fde-night-2026"
+    },
+    {
+      "id": "hangzhou-fde-pro-20261128",
+      "title": "杭州 FDE Pro 企业 AI 转型大会",
+      "description": "由 HA7CH 发起，延续北京、上海、深圳 FDE Pro 大会的交流实践，聚焦企业如何成为 AI Native Company。与企业负责人、FDE 和 AI 产品团队一起，讨论 AI 如何进入真实业务流程，以及如何组织实施、判断效果。 本场免费，参会名额60人；2026年11月28日14:00–17:00（Asia/Shanghai），浙江省杭州市西湖区三墩镇西园五路8号，紫天大厦11楼。具体嘉宾与议程待公布。",
+      "time": "2026年11月28日 14:00–17:00（北京时间，Asia/Shanghai）",
+      "date": null,
+      "status": "closed",
+      "href": "https://mee7.ha7ch.com/e/hangzhou-fde-pro-20261128"
+    },
+    {
+      "id": "shanghai-fde-anc-pro-20261227",
+      "title": "HA7CH 上海场｜SHANGHAI FDE/ANC PRO：企业如何推进 AI 转型？",
+      "description": "HA7CH 主办，零阻出海、蝌动科技合办。从业务现场出发，讨论企业推进 AI 转型时，组织管理与团队协作如何跟上。",
+      "time": "2026 年 12 月 27 日（周日）14:00–17:00",
+      "date": null,
+      "status": "open",
+      "href": "https://mee7.ha7ch.com/e/shanghai-fde-anc-pro-20261227"
     }
   ],
   "projects": [
@@ -141,7 +160,7 @@
       "description": "HA7CH AI Native School — 加载即入学的带学 skill；内容托管 school.ha7ch.com(site/)，SkillHub 上是薄加载器(publish/loader/)",
       "href": "https://github.com/HA7CH/ha7ch-school",
       "website": "https://ha7ch-school.vercel.app",
-      "updatedAt": "2026-09-03"
+      "updatedAt": "2026-11-21"
     },
     {
       "id": "ha7ch-stanford",
@@ -157,7 +176,7 @@
       "description": "把你的团队变成 AI native company:一台 Mac mini,一人一个 bot,公司知识全在 markdown 里。One Mac mini, one bot per person, all company knowledge in markdown.",
       "href": "https://github.com/HA7CH/ai-native-company",
       "website": null,
-      "updatedAt": "2026-07-28"
+      "updatedAt": "2026-09-14"
     },
     {
       "id": "anc-transcribe-audio",
@@ -173,7 +192,7 @@
       "description": "Open Agent Skill for HA7CH FDE Camp, ANC methodology, certification, and project matching",
       "href": "https://github.com/HA7CH/anc-fde-camp",
       "website": null,
-      "updatedAt": "2026-09-02"
+      "updatedAt": "2026-11-21"
     },
     {
       "id": "anc-diagnosis",
@@ -191,6 +210,5 @@
       "website": null,
       "updatedAt": "2026-09-04"
     }
-  ],
-  "eventsSyncedAt": "2026-09-09T08:58:40.538859Z"
+  ]
 }
