@@ -5,7 +5,7 @@ import { join } from "node:path";
 
 const root = new URL("../", import.meta.url);
 const site = "https://mee7.ha7ch.com";
-const excluded = new Set(["adventurex", "s26-onboard"]);
+const excluded = new Set(["adventurex", "s26-onboard", "fde-fellowship-20261225"]);
 const publicRepos = new Set([
   "ha7ch-school", "anc-fde-camp", "anc-diagnosis", "anc-executive-camp", "anc-transcribe-audio", "cv-pro",
   "fde-playground", "geng-pro", "ha7ch-stanford", "ai-native-company"
