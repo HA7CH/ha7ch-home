@@ -23,6 +23,17 @@ const eventArchives: Record<string, { href: string; updatedAt: string }> = {
   "beijing-fde-pro": { href: "https://mee7.ha7ch.com/e/beijing-fde-pro", updatedAt: "2026-09-07" }
 };
 
+// Events published on a partner's site; mee7 does not know them, so the sync cannot bring them.
+const partnerEvents: typeof snapshot.events = [{
+  id: "shenzhen-fde-workshop-20261216",
+  title: "muShenzhen FDE Workshop · Demo 挺酷，周一能用吗？",
+  description: "在深圳 muShenzhen 与 The Mu 合办。两场动手工作坊加圆桌，聊一个 Demo 怎样变成客户真正用得起来的产品。",
+  time: "2026 年 12 月 16 日（周三）13:00–15:30",
+  date: "2026-12-16",
+  status: "closed",
+  href: "https://sola.day/event/detail/3n32efbt5esfj"
+}];
+
 function eventStatus(event: typeof snapshot.events[number]) {
   return eventArchives[event.id] ? "closed" : event.status;
 }
@@ -54,7 +65,7 @@ function eventItem(event: typeof snapshot.events[number]): ListItem {
   };
 }
 
-export const events: ListItem[] = [...snapshot.events]
+export const events: ListItem[] = [...snapshot.events, ...partnerEvents]
   .filter((event) => event.status === "open" || event.status === "closed")
   .map(eventItem)
   .sort((a, b) => {
