@@ -34,7 +34,7 @@ const faqEn: Array<{ q: string; a: string }> = [
   },
   {
     q: "How do I delete my data?",
-    a: "Everything is stored locally on your device. To remove all Raily data, simply delete the app — there is nothing on our servers to remove.",
+    a: "Trips live on your iPhone and, with iCloud sync on, in your own iCloud. If you joined Raily Friends, open Friends and choose Leave Raily Friends before you delete the app: that removes your name, connections and shared trips from our server at once. Trips registered for alerts are removed when you delete them, or shortly after arrival. For anything else, email us.",
   },
 ];
 
@@ -53,7 +53,7 @@ const faqZh: Array<{ q: string; a: string }> = [
   },
   {
     q: "如何删除我的数据?",
-    a: "所有数据都存在你设备本地。要清除 Raily 的全部数据,直接卸载 app 即可 —— 我们的服务器上没有任何东西需要删除。",
+    a: "行程保存在你的 iPhone 上；打开 iCloud 同步后，也保存在你自己的 iCloud 里。如果加入过 Raily 好友，请在卸载前到好友页选择「退出 Raily 好友」，你的名字、好友关系和共享的行程会立即从服务器删除。为提醒登记的行程，在你删除它或列车到达后不久就会删除。其他情况请发邮件给我们。",
   },
 ];
 
@@ -67,7 +67,7 @@ export default function RailySupport() {
         <header className="writing-header">
           <h1 className="writing-title">Raily Support</h1>
           <div className="writing-meta">
-            <time dateTime="2026-05-10">Last updated May 10, 2026</time>
+            <time dateTime="2026-12-31">Last updated December 31, 2026</time>
           </div>
         </header>
         <div className="writing-body legal-body">
@@ -93,7 +93,7 @@ export default function RailySupport() {
 
           <section className="legal-zh-intro">
             <h2>Raily 帮助</h2>
-            <p className="legal-meta">最后更新 2026-05-10</p>
+            <p className="legal-meta">最后更新 2026-12-31</p>
           </section>
           <section>
             <p>
