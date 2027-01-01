@@ -79,6 +79,15 @@ test('llms file format and every local index target resolves', async () => {
     if (path.startsWith("/writing/") && path.endsWith(".md")) assert.ok(!body.startsWith("# HA7CH\n"), path);
   });
 });
+test('preserve writing permalinks, exports, languages and queries on the blog', async () => {
+  for (const path of ['', '/harvard-is-not-harvard', '/harvard-is-not-harvard/zh?ref=old', '/zero-token-design.md', '/zero-token-design/zh.md', '/zero-token-design/md', '/zero-token-design/cards/zh/0', '/zero-token-design/og-11']) {
+    const r = await get('/writing'+path, 'text/markdown', {redirect:'manual'});
+    assert.equal(r.status,308,path);
+    assert.equal(r.headers.get('location'), 'https://blog.ha7ch.com/'+(path?'writing'+path:''),path);
+  }
+  assert.match(await markdown('/llms.txt'), /https:\/\/blog\.ha7ch\.com\/writing\/harvard-is-not-harvard\/zh\.md/);
+  assert.ok(!(await (await get('/sitemap.xml','*/*')).text()).includes('ha7ch.com/writing/'));
+});
 test('sitemap public routes and robots', async () => {
   const r = await get('/sitemap.xml', '*/*'); assert.equal(r.status,200);
   const xml = await r.text();

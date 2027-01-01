@@ -23,6 +23,7 @@ export const homeIntroduction = {
 export const homeLinks = [
   { zh: "HA7CH 公开 Skill", en: "HA7CH public Skill", href: "/SKILL.md" },
   { zh: "产品与状态（含 Lia、aipeep.me RIP）", en: "Products and status (including Lia and aipeep.me RIP)", href: "/llms.txt" },
+  { zh: "中英文文章", en: "HA7CH Blog", href: "https://blog.ha7ch.com/" },
   { zh: "公司介绍", en: "Company", href: "/about" },
   { zh: "企业部署", en: "Enterprise deployment", href: "/hdc" },
   { zh: "教育", en: "Education", href: "/academy" },

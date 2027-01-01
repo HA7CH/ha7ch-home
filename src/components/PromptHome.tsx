@@ -45,6 +45,7 @@ export default function PromptHome({ initialLanguage }: { initialLanguage: HomeL
 
   return <main className={styles.shell} lang={en ? "en" : "zh-CN"}>
     <div className={styles.language}>
+      <a className={styles.blog} href={en ? "https://blog.ha7ch.com/en/" : "https://blog.ha7ch.com/"}>Blog</a>
       <DropdownMenu>
         <DropdownMenu.Trigger render={<button id="home-language" className={styles.languageTrigger} />}>
           <span>Language:</span><span className={styles.currentLanguage}>{en ? "English" : "中文"}</span>

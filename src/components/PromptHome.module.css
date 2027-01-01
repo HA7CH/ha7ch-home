@@ -15,6 +15,8 @@
 :global(body):has(.shell) { background: #fdfdfc; }
 :global(body):has(.shell)::before { display: none; }
 @media(max-width: 480px) { .shell { padding: 88px 20px 48px; } .brand { margin-bottom: 36px; } .instruction { margin-bottom: 22px; } .promptRow { gap: 8px; padding-top: 22px; } .copy { padding: 8px; } .language { right: 20px; } }
+.blog { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 10px; color: #111; text-decoration: none; }
+.blog:hover { text-decoration: underline; text-underline-offset: 4px; }
 .languageTrigger { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 10px; background: transparent; color: #666; font: inherit; cursor: pointer; border-radius: 7px; }
 .currentLanguage { color: #111; }
 .languageTrigger:hover, .languageTrigger[data-popup-open] { background: #f0f0ee; }
