@@ -18,6 +18,9 @@ const nextConfig: NextConfig = {
     // The event system moved out to mee7 (the AI-bouncer event SaaS). Old URLs keep working
     // forever: landing pages, OG cards and pairing links all 301 to the new home.
     return [
+      // Keep both language variants, Markdown exports and image URLs addressable.
+      { source: "/writing", destination: "https://blog.ha7ch.com/", permanent: true },
+      { source: "/writing/:path*", destination: "https://blog.ha7ch.com/writing/:path*", permanent: true },
       {
         source: "/event",
         destination: "https://mee7.ha7ch.com",

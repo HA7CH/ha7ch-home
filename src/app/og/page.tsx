@@ -27,9 +27,9 @@ export default function OGPreview() {
             <div style={{ display: "flex", gap: "20px", flexWrap: "wrap" }}>
               {RATIOS.map(({ label, path, w, h }) => (
                 <div key={path} style={{ width: w, maxWidth: "100%", minWidth: 0 }}>
-                  <a href={`/writing/${slug}/${path}`} target="_blank" style={{ display: "block" }}>
+                  <a href={`https://blog.ha7ch.com/writing/${slug}/${path}`} target="_blank" style={{ display: "block" }}>
                     <img
-                      src={`/writing/${slug}/${path}`}
+                      src={`https://blog.ha7ch.com/writing/${slug}/${path}`}
                       alt={label}
                       loading="lazy"
                       style={{ width: "100%", height: "auto", aspectRatio: `${w} / ${h}`, objectFit: "cover", border: "1px solid #ddd", display: "block" }}

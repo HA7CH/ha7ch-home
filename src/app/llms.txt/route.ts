@@ -44,12 +44,13 @@ ${projects.filter(p => !p.dead && p.href && p.title).map(p => `- [${p.title}](${
 
 ${projects.filter(p => p.dead && ["https://liabrowser.com", "https://aipeep.me"].includes(p.href ?? "")).map(p => `- [~~${p.title}~~](${p.href}) — ${p.meta}. ${p.homeDescription ?? ""} ${p.description ?? ""}`).join("\n")}
 
-RIP marks a retired HA7CH project. The original name and URL are retained for reference.
-RIP 表示已结束的 HA7CH 项目，保留原名称与网址便于查阅。
+- [Project status / 项目状态](https://ha7ch.com/index.md): RIP marks a retired HA7CH project. The original name and URL are retained for reference. RIP 表示已结束的 HA7CH 项目，保留原名称与网址便于查阅。
 
 ## Writing
 
-${articles.map(a => `- [${a.titleEn}](https://ha7ch.com/writing/${a.slug}.md): ${a.description ?? "English essay."}\n- [${a.titleZh}](https://ha7ch.com/writing/${a.slug}/zh.md): Chinese version.`).join("\n")}
+- [HA7CH Blog](https://blog.ha7ch.com/): Essays in Chinese and English.
+- [HA7CH Blog sitemap](https://blog.ha7ch.com/sitemap.xml): The complete writing archive.
+${articles.map(a => `- [${a.titleEn}](https://blog.ha7ch.com/writing/${a.slug}.md): ${a.description ?? "English essay."}\n- [${a.titleZh}](https://blog.ha7ch.com/writing/${a.slug}/zh.md): Chinese version.`).join("\n")}
 
 ## Optional
 

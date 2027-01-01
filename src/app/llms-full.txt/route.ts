@@ -1,7 +1,7 @@
 import { articles } from "@/content/writing";
 import { company, companyMarkdown } from "@/content/company";
 
-const BASE_URL = "https://ha7ch.com";
+const BASE_URL = "https://blog.ha7ch.com";
 
 function toMarkdown(paragraphs: string[]): string {
   return paragraphs.map((p) => p.trim()).join("\n\n");
@@ -10,7 +10,7 @@ function toMarkdown(paragraphs: string[]): string {
 export function GET() {
   const header = `# HA7CH — Full Corpus
 
-> ${company.description} This file includes our company overview and every essay published at ${BASE_URL}/writing. Each essay is also available individually at /writing/{slug}/md.
+> ${company.description} This file includes our company overview and every essay published at ${BASE_URL}/. Each essay is also available individually at ${BASE_URL}/writing/{slug}/md.
 
 ${companyMarkdown()}
 
