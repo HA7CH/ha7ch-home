@@ -18,6 +18,12 @@ const nextConfig: NextConfig = {
     // The event system moved out to mee7 (the AI-bouncer event SaaS). Old URLs keep working
     // forever: landing pages, OG cards and pairing links all 301 to the new home.
     return [
+      // Raily's pages live on its own domain; App Store versions up to 1.5.0 link here.
+      {
+        source: "/raily/:page(privacy|support|sources)",
+        destination: "https://raily.ha7ch.com/:page",
+        permanent: true,
+      },
       {
         source: "/event",
         destination: "https://mee7.ha7ch.com",
